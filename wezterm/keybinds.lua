@@ -47,6 +47,18 @@ return {
 		},
 
 		-- タブ操作
+		{
+			key = ",",
+			mods = "LEADER",
+			action = act.PromptInputLine({
+				description = "Enter new name for tab",
+				action = wezterm.action_callback(function(window, pane, line)
+					if line then
+						window:active_tab():set_title(line)
+					end
+				end),
+			}),
+		},
 		{ key = "Tab", mods = "CTRL", action = act.ActivateTabRelative(1) },
 		{ key = "Tab", mods = "CTRL|SHIFT", action = act.ActivateTabRelative(-1) },
 		{ key = "{", mods = "LEADER", action = act.MoveTabRelative(-1) },

@@ -63,7 +63,11 @@ wezterm.on("format-tab-title", function(tab, tabs, panes, config, hover, max_wid
 		background = "#ae8b2d"
 		foreground = "#FFFFFF"
 	end
-	local title = "   " .. wezterm.truncate_right(tab.active_pane.title, max_width - 1) .. "   "
+	local tab_title = tab.tab_title
+	if not tab_title or tab_title == "" then
+		tab_title = tab.active_pane.title
+	end
+	local title = "   " .. wezterm.truncate_right(tab_title, max_width - 1) .. "   "
 	return {
 		{ Background = { Color = background } },
 		{ Foreground = { Color = foreground } },
