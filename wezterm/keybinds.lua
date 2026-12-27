@@ -61,6 +61,15 @@ return {
 		},
 		{ key = "Tab", mods = "CTRL", action = act.ActivateTabRelative(1) },
 		{ key = "Tab", mods = "CTRL|SHIFT", action = act.ActivateTabRelative(-1) },
+		-- Alt+1 でタブ1(tmux)、Alt+2 でタブ2(herdr) に直接切り替え
+		{ key = "1", mods = "ALT", action = act.ActivateTab(0) },
+		{ key = "2", mods = "ALT", action = act.ActivateTab(1) },
+		-- LEADER(Alt+q) → h で herdr 用の新規タブを開く
+		{
+			key = "h",
+			mods = "LEADER",
+			action = act.SpawnCommandInNewTab({ args = { "zsh", "-ic", "herdr" } }),
+		},
 		{ key = "{", mods = "LEADER", action = act.MoveTabRelative(-1) },
 		{ key = "}", mods = "LEADER", action = act.MoveTabRelative(1) },
 		{ key = "t", mods = "CMD", action = act.SpawnTab("CurrentPaneDomain") },

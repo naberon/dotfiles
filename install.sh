@@ -23,3 +23,7 @@ create_link ~/workspace/dotfiles/sheldon ~/.config/sheldon
 create_link ~/workspace/dotfiles/wezterm ~/.config/wezterm
 create_link ~/workspace/dotfiles/nvim ~/.config/nvim
 create_link ~/workspace/dotfiles/lazygit ~/.config/lazygit
+
+# herdr: 実行時ファイル（sock/log/session）を含むためディレクトリではなく config.toml のみリンク
+mkdir -p ~/.config/herdr
+create_link ~/workspace/dotfiles/herdr/config.toml ~/.config/herdr/config.toml

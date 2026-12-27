@@ -3,6 +3,7 @@
 echo "Deleting the old files"
 echo "Symlinking files"
 unlink ~/.zshrc
+unlink ~/.config/herdr/config.toml
 #ln -s ~/dotfiles/gemrc ~/.gemrc
 #ln -s ~/dotfiles/gitconfig ~/.gitconfig
 #ln -s ~/dotfiles/tigrc ~/.tigrc

@@ -95,7 +95,7 @@ sheldon でプラグイン管理（設定: `sheldon/plugins.toml`）、テーマ
 
 ### Tmux (`tmux/tmux.conf`)
 
-- プレフィックスキー: `Ctrl+J`（デフォルトの `Ctrl+B` から変更）
+- プレフィックスキー: `Ctrl+B`（デフォルトのまま）
 - ペイン操作: vi 風キーバインド（h/j/k/l）
 - 分割: `|` で垂直、`-` で水平
 - true color 対応済み

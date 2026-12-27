@@ -1,0 +1,26 @@
+onboarding = false
+[ui]
+agent_panel_sort = "spaces"
+status_indicators = "symbols"
+tab_bar_position = "bottom"
+tab_bar_right = [
+  { type = "zoom" },
+  { type = "hostname" },
+  { type = "datetime", format = "%H:%M" },
+]
+
+[ui.toast]
+delivery = "herdr"
+
+[ui.sound]
+enabled = false
+
+[keys]
+detach = ["prefix+q", "prefix+d"]
+# tmux の C-b C-n / C-p / C-c に合わせる（Ctrl を押したままでも動くように）
+new_tab = ["prefix+c", "prefix+ctrl+c"]
+next_tab = ["prefix+n", "prefix+ctrl+n"]
+previous_tab = ["prefix+p", "prefix+ctrl+p"]
+focus_pane_down = ["prefix+j", "prefix+ctrl+j"]
+focus_pane_up = ["prefix+k", "prefix+ctrl+k"]
+focus_pane_right = ["prefix+l", "prefix+ctrl+l"]
