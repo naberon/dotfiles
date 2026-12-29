@@ -24,6 +24,8 @@ config.scrollback_lines = 10000
 config.audible_bell = "Disabled"
 -- 更新チェック通知を無効化
 config.check_for_updates = false
+-- Wayland ネイティブ描画を無効化（XWayland で起動）。最大化/全画面時の下端見切れ対策
+config.enable_wayland = false
 
 --config.default_domain = "WSL:Ubuntu-24.04"
 
